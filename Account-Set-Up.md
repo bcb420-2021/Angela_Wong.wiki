@@ -34,7 +34,7 @@ docker run -e PASSWORD=changeit --rm \
 
 - `-v "$(pwd)":/home/rstudio/projects` maps to current directory that was used to run code
 
-## Creating First Notebook on Docker
+## Creating First Notebook Using Docker
 
 - Go to [localhost:8787](http://localhost:8787/) in web browser (username: rstudio; password: changeit)
 - Make sure Docker is running (can check in Docker Desktop icon on top of screen)
