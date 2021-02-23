@@ -4,6 +4,8 @@ The objective of the journal is to document my workflow and information I did no
 
 Time taken: 1.5 days
 
+[Link to assignment HTML page](https://github.com/bcb420-2021/Angela_Wong/blob/main/Assignment1.html)
+
 
 ## Procedure:
 
