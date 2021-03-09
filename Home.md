@@ -1,3 +1,14 @@
-Welcome to the Angela_Wong wiki!
+## My Information:
 
-A place to put all my journal entries.
+- Name: Angela Wong
+- Programs: Bioinformatics and Computational Biology, Cellular and Molecular Biology
+- Course Repo: https://github.com/bcb420-2021/Angela_Wong
+
+## Journal Entries:
+
+1. [Account Set Up](https://github.com/bcb420-2021/Angela_Wong/wiki/Journal-Entry-1:-Account-Set-Up)
+2. [R Basics Refresher](https://github.com/bcb420-2021/Angela_Wong/wiki/Journal-Entry-2:-R-Basics-Refresher)
+3. [Assignment 1](https://github.com/bcb420-2021/Angela_Wong/wiki/Journal-Entry-3:-Assignment-1)
+4. [Homework 1](https://github.com/bcb420-2021/Angela_Wong/wiki/Journal-Entry-5:-Homework-1)
+5. [Homework 2](https://github.com/bcb420-2021/Angela_Wong/wiki/Journal-Entry-4:-g:Profiler-Homework)
+6. [Assignment 2](https://github.com/bcb420-2021/Angela_Wong/wiki/Journal-Entry-6:-Assignment-2-Journal)
