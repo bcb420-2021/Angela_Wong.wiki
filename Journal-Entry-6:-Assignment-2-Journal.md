@@ -1,6 +1,12 @@
 ## Objective
 
-The objective of this journal is to document work that I did in Assignment 2 that may not have made it in to the assignment file
+The objective of this journal is to document work that I did in Assignment 2 that may not have made it in to the assignment file.
+
+Time taken: ~3 days
+
+Link to .Rmd file: [Assignment 2](https://github.com/bcb420-2021/Angela_Wong/blob/main/A2_AngelaWong.Rmd)
+
+Link to .html file: [Assignment 2 HTML](https://github.com/bcb420-2021/Angela_Wong/blob/main/A2_AngelaWong.html)
 
 ## Procedure
 
