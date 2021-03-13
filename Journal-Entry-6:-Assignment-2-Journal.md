@@ -1,11 +1,3 @@
-- [Objective]()
-
-- [Procedure]()
-
-- [Results]()
-
-    - [Differential Gene Expression]()
-
 ## Objective
 
 The objective of this journal is to document work that I did in Assignment 2 that may not have made it in to the assignment file
@@ -54,4 +46,14 @@ At the end of this section, there were 2482 up-regulated genes and 2711 down-reg
 
 ### Thresholded Over-Representation Analysis
 
+When I was running the text file query in g:profiler, there were some genes that matched to multiple different Ensembl IDs with different number of GO annotations: AARSD1, ACTL10, ARL17A, CACNB4, CBWD3, CHN2, CSNK1E, CYB5RL, DDX11L2, DGCR5, ELFN2, F8A1, FOXP1, GPR89B, GTF2H2, GTF2IRD2B, HIST1H2AK, HIST1H2BC, IRS4, KRT222, MAGED4, MIEF1, NDUFB8, PCDHB2, POLR2J3, PRICKLE2-AS1, RGS5, RPP14, RPP21, SERF1A, SFTA3, SGK3, SLC35D2, SNORA63, SNORA70, SNORA72, SNORD28, SNORD30, SNORD33, SNORD38B, SNORD63, SNORD81, TMSB15B, ZNF585B, ZNF747, and ZNF883. Some had GO annotations and some did not, so I ran the query twice for each file, once with the ambiguous genes (choosing the Ensembl ID with the most GO annotations) and another time without any of the ambiguous genes. The results with and without the ambiguous genes were different from each other. There were also a number of genes that did not have any GO annotations: DDX11L2, DGCR5, PRICKLE2-AS1, SFTA3, SNORA63, SNORA70, SNORA72, SNORD28, SNORD30, SNORD33, SNORD38B, SNORD63, and SNORD81. In both runs, I did not include these genes because including them did not seem make a difference. 
+
+### Interpretation Questions
+
+The top terms I got from the over-representation analysis were not mentioned in the paper. However, the top terms can still be related to the findings and conclusions made in the paper.
+
 ## Conclusion and Outlook
+
+- Need to make a note of all the changes made to the data and the variables used (whether or not they were re-assigned)
+- To cite code that is not my own (without a link to the original code): add comment in code chunk indicating not original
+- `apply()` is a useful function to use if highlights/classification is needed to for values in a dataframe (can go row-by-row or column-by-column and can define specific function to classify the terms)
