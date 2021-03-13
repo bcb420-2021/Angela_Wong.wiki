@@ -58,6 +58,12 @@ When I was running the text file query in g:profiler, there were some genes that
 
 The top terms I got from the over-representation analysis were not mentioned in the paper. However, the top terms can still be related to the findings and conclusions made in the paper.
 
+### Compile HTML in Docker
+
+```
+docker run --rm -it -v "$(pwd)":/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A2_AngelaWong.Rmd',output_file='/home/rstudio/projects/A2_AngelaWong.html')"
+```
+
 ## Conclusion and Outlook
 
 - Need to make a note of all the changes made to the data and the variables used (whether or not they were re-assigned)
