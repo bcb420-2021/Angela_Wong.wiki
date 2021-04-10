@@ -2,8 +2,6 @@
 
 The goal of this journal is to practice using GSEA and answer the homework 3 questions
 
-[Link to assignment HTML page](https://github.com/bcb420-2021/Angela_Wong/blob/main/A3_AngelaWong.html)
-
 ## Procedure
 
 - Answer the homework questions and update results
