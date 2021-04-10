@@ -2,6 +2,8 @@
 
 Take the ranked data that was created in Assignment #2 and perform non-thresholded pathway analysis. Summarize and visualize your results using Cytoscape and the Enrichment map pipeline.
 
+[Link to assignment HTML page](https://github.com/bcb420-2021/Angela_Wong/blob/main/A3_AngelaWong.html)
+
 # Procedure:
 
 - Conduct non-thresholded gene set enrichment analysis using the ranked set of genes from Assignment #2
